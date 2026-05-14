@@ -1,0 +1,21 @@
+{
+  "name": "careerflow-qa-assignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:landing": "playwright test landing.spec.js",
+    "test:auth": "playwright test login.spec.js signup.spec.js",
+    "test:jobs": "playwright test job-tracker.spec.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0"
+  }
+}
